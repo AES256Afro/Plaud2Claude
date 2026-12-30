@@ -1,0 +1,21 @@
+# Dependabot looks every weekday and opens a pull request for each new version.
+# Patch releases come together in one. Security fixes come at once.
+version: 2
+updates:
+  - package-ecosystem: docker
+    directories:
+      - "/"
+    schedule:
+      interval: daily
+    groups:
+      patches:
+        update-types: [patch]
+
+  - package-ecosystem: github-actions
+    directories:
+      - "/"
+    schedule:
+      interval: daily
+    groups:
+      patches:
+        update-types: [patch]
